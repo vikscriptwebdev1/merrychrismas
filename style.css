@@ -1,0 +1,167 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #071b16,
+        #123c2c,
+        #071b16
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Georgia, serif;
+    color: white;
+    overflow-x: hidden;
+    padding: 25px 15px;
+}
+
+.christmas-card {
+    position: relative;
+    width: 100%;
+    max-width: 430px;
+    padding: 35px 25px;
+    text-align: center;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,215,120,0.4);
+    border-radius: 25px;
+    box-shadow: 0 0 40px rgba(255,190,70,0.15);
+    animation: appear 1.5s ease;
+    z-index: 2;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.lights {
+    font-size: 27px;
+    margin-bottom: 15px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { opacity: 0.5; }
+    to { opacity: 1; }
+}
+
+.tree {
+    font-size: 95px;
+    margin: 10px 0;
+    animation: bounce 3s infinite ease-in-out;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+.small-text {
+    color: #e8c879;
+    letter-spacing: 2px;
+    font-size: 12px;
+    margin: 15px 0;
+}
+
+h1 {
+    color: #f5d58b;
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+h2 {
+    color: #ffb6c1;
+    font-size: 27px;
+    font-weight: normal;
+}
+
+.divider {
+    margin: 25px 0;
+    color: #f5d58b;
+}
+
+.message {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #f5f1e8;
+}
+
+.signature {
+    color: #ffb6c1;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+button {
+    margin-top: 25px;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #d4a64e, #f7df9c);
+    color: #183225;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 20px #f5d58b;
+}
+
+.hidden {
+    display: none;
+}
+
+#surprise {
+    margin-top: 20px;
+    line-height: 1.7;
+    color: #ffd5df;
+    animation: appear 1s ease;
+}
+
+footer {
+    margin-top: 30px;
+    font-size: 12px;
+    color: #d6c9a8;
+}
+
+/* Falling snow */
+
+.snowflake {
+    position: fixed;
+    top: -20px;
+    color: white;
+    pointer-events: none;
+    animation: snowfall linear infinite;
+    z-index: 1;
+}
+
+@keyframes snowfall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+@media (max-width: 400px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    .christmas-card {
+        padding: 30px 18px;
+    }
+}
